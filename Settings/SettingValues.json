@@ -1,0 +1,31 @@
+{
+  "hide_lines": false,
+  "chart_window_size": 7000,
+  "chart_font_size2": 7.5,
+  "chart_line_thickness": 2.5,
+  "average_values": 200,
+  "num_cols": 3,
+  "allow_scrollbar": false,
+  "voltageColor": {
+    "R": 0,
+    "G": 0,
+    "B": 255,
+    "A": 255,
+    "IsKnownColor": true,
+    "IsEmpty": false,
+    "IsNamedColor": true,
+    "IsSystemColor": false,
+    "Name": "Blue"
+  },
+  "currentColor": {
+    "R": 255,
+    "G": 0,
+    "B": 0,
+    "A": 255,
+    "IsKnownColor": true,
+    "IsEmpty": false,
+    "IsNamedColor": true,
+    "IsSystemColor": false,
+    "Name": "Red"
+  }
+}
